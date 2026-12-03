@@ -1,0 +1,7 @@
+.site-preview/
+*.tar.gz
+node_modules/
+.env
+__pycache__/
+_site/
+.openai/
